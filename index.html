@@ -4,40 +4,98 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wenqi (Olivia) Di</title>
-<meta name="claude:search" content="A minimalist academic personal website for a biomedical engineering researcher. It lists research abstracts and engineering projects as cards with small interactive line-drawn animations and small black link tags, beside a profile column with affiliations and dated news. Monochrome, two-column layout in the style of an HCI or engineering student portfolio.">
+<meta name="description" content="A personal academic website for a biomedical and mechanical engineering PhD student, with a light purple header band, a white content panel and a sidebar menu. It has a welcome section with a photo, research and project cards with small interactive animations, leadership and outreach timelines, and dated news. Similar to a faculty or graduate student homepage.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f3f3f1,#121212);--ink:light-dark(#141414,#ececea);--mute:light-dark(#5c5c5c,#a6a6a2);--line:light-dark(#141414,#ececea);--chip:light-dark(#e2e2df,#2a2a2a);--sq:light-dark(#8a8a8a,#7a7a7a);--card:light-dark(#fff,#1b1b1b)}
+:root{color-scheme:light dark;--band:light-dark(#7a62b6,#3b2a63);--bg:light-dark(#fdfcff,#17131f);--ink:light-dark(#2a2238,#ece8f4);--mute:light-dark(#5f5870,#aaa2b9);--line:light-dark(#2a2238,#ece8f4);--link:light-dark(#4b2e83,#c7b8ee);--chip:light-dark(#ebe5f5,#2c2440);--sq:light-dark(#b7a57a,#b7a57a);--card:light-dark(#fff,#1e1929);--rule:light-dark(#d9d1e8,#3a3150)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.55 Roboto,system-ui,sans-serif;letter-spacing:.01em;overflow-x:clip}
-a{color:inherit;text-decoration:underline;text-underline-offset:2px}a:hover{text-decoration-thickness:2px}
-h3{font:italic 700 17px/1.2 Roboto,sans-serif;letter-spacing:.03em;display:flex;align-items:center;gap:14px;margin:44px 0 26px}
-h3::after{content:"";flex:1;border-top:1.5px solid var(--line)}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.tags a{font:700 11px/1 "Roboto Mono",monospace;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;background:var(--ink);color:var(--bg);padding:5px 9px}
-.tags a:hover{opacity:.75}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+body{margin:0;background:var(--band);color:var(--ink);font:300 16px/1.65 Poppins,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:3px}
+h2{font:300 32px/1.15 Poppins,sans-serif;margin:0 0 22px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tags a{font:700 10.5px/1 "Roboto Mono",monospace;letter-spacing:.08em;text-transform:uppercase;background:var(--link);color:var(--bg);padding:6px 9px;border-radius:3px}
+.tags a:hover{opacity:.8;text-decoration:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.wrap{max-width:1040px;margin:0 auto;padding:40px 24px 64px}
-.mark{width:12px;height:12px;background:var(--ink);margin:0 0 40px 12px}
-.grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:48px}
-@media(max-width:820px){.grid{grid-template-columns:minmax(0,1fr)}.side{order:-1}}
-.box{border:1.5px solid var(--line);padding:16px 24px;margin:0 0 16px}
-.box p{margin:0}
-.lead{margin:0}
+header{max-width:1240px;margin:0 auto;padding:40px 32px 22px;color:#fff;font:300 clamp(30px,4.4vw,44px)/1.05 Poppins,sans-serif}
+header b{font-weight:600;font-variant:small-caps;letter-spacing:.02em}
+.shell{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) 150px;align-items:start}
+.panel{background:var(--bg);border-radius:0 18px 0 0;padding:40px 36px 56px;min-height:100vh}
+nav{position:sticky;top:0;padding-top:220px}
+nav a{display:block;color:#fff;font-weight:400;padding:18px 14px;text-align:center;border-bottom:1px solid rgba(255,255,255,.28);margin:0 10px}
+nav a:hover{text-decoration:none;background:rgba(255,255,255,.1)}
+nav a.on{background:var(--bg);color:var(--link);margin:0;border-radius:0 10px 10px 0;border-bottom-color:transparent;font-weight:500}
+nav .mail{border:0;margin-top:40px;font:500 12px "Roboto Mono",monospace}
+section{padding:36px 0 8px;border-top:2px solid var(--rule)}
+#about{border:0;padding-top:0}
+@media(max-width:820px){
+ header{padding:26px 18px 16px}
+ .shell{grid-template-columns:minmax(0,1fr)}
+ nav{order:-1;position:sticky;top:0;z-index:5;padding:0;background:var(--band);display:flex;overflow-x:auto;scrollbar-width:none}
+ nav a{flex:none;padding:12px 14px;margin:0;border:0;font-size:14.5px}
+ nav a.on{border-radius:10px 10px 0 0}
+ nav .mail{margin:0}
+ .panel{border-radius:0;padding:28px 18px 48px}
+ html{scroll-padding-top:60px}
+}
 </style>
-<div class="wrap">
-<div class="mark" aria-hidden="true"></div>
-<div class="grid">
-<main>
-  <div class="box"><p>I am a second-year PhD student in Mechanical Engineering at the University of Washington, advised by <a href="https://orthop.washington.edu/faculty-profiles/feini-qu-vmd-phd.html">Prof. Feini (Sylvia) Qu</a>, building 3D stem cell systems to study tissue regeneration microenvironments.</p></div>
-  <p class="lead">I translate biomedical research into scalable solutions, from (1) rigorous bench science in biomechanics and regenerative medicine to (2) the hardware, business case and market strategy that carry it to patients.</p>
+<header>Wenqi (Olivia) <b>Di</b></header>
+<div class="shell">
+<main class="panel">
+
+<style>
+.welcome{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:40px;align-items:start}
+@media(max-width:900px){.welcome{grid-template-columns:minmax(0,1fr);gap:24px}.pf{max-width:320px}}
+.pf{aspect-ratio:1;overflow:hidden;border-radius:24px;border:2px solid var(--chip)}
+.pf img{display:block}
+.welcome h3{font:400 21px/1.3 Poppins,sans-serif;margin:4px 0 14px}
+.welcome p{margin:0 0 14px;color:var(--mute)}
+.facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 28px;margin-top:30px;font-size:14.5px}
+@media(max-width:600px){.facts{grid-template-columns:minmax(0,1fr)}}
+.facts h4{margin:0 0 6px;font:600 13px/1.3 Poppins,sans-serif;color:var(--link)}
+.facts h4::before{content:"";display:inline-block;width:9px;height:9px;background:var(--sq);margin-right:8px;vertical-align:1px}
+.facts p{margin:0 0 4px;color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.links a{font:500 11.5px/1 "Roboto Mono",monospace;letter-spacing:.06em;text-transform:uppercase;border:1.5px solid var(--link);padding:8px 11px;border-radius:4px}
+.links a:hover{background:var(--link);color:var(--bg);text-decoration:none}
+</style>
+<section id="about">
+ <div class="welcome">
+  <div class="pf"><img src="headshot.jpg" alt="Wenqi (Olivia) Di" style="width:158.8%;max-width:none;margin:-29.4% 0 0 -19.1%"></div>
+  <div>
+   <h3>Welcome to my website!</h3>
+   <p>I am Wenqi (Olivia) Di (狄文绮), a second-year PhD student in <a href="https://www.me.washington.edu/">Mechanical Engineering</a> at the <a href="https://www.washington.edu/">University of Washington</a>, advised by <a href="https://orthop.washington.edu/faculty-profiles/feini-qu-vmd-phd.html">Prof. Feini (Sylvia) Qu</a>. I build 3D stem cell systems to study tissue regeneration microenvironments, and I am a College of Engineering Dean's Fellow and Ron and Wanda Crockett Endowed Fellow.</p>
+   <p>Before UW, I earned a B.S. in Biomedical Engineering and a B.A. in Economics at the <a href="https://www.rochester.edu/">University of Rochester</a>, worked on synthetic cartilage biomechanics, led entrepreneurship for a <a href="https://2023.igem.wiki/rochester/">Gold Medal iGEM team</a>, and interned at McKinsey &amp; Company. I like work that carries rigorous science all the way to something people can use.</p>
+   <div class="links">
+    <a href="mailto:wdi2@uw.edu">wdi2@uw.edu</a><a href="https://linkedin.com/in/wdi2">LinkedIn</a><a href="https://github.com/wenqioliviadi">GitHub</a><a href="Olivia_Di_Resume.pdf">CV</a>
+   </div>
+  </div>
+ </div>
+ <div class="facts">
+  <div><h4>Current affiliation</h4><p>Qu Lab, Orthopaedic Surgery &amp; Sports Medicine and Institute for Stem Cell &amp; Regenerative Medicine, University of Washington</p></div>
+  <div><h4>Previous affiliations</h4><p>Buckley Lab and Lopatkin Lab, University of Rochester · iGEM Team RoSynth · McKinsey &amp; Company</p></div>
+  <div><h4>Education</h4><p>Ph.D. Mechanical Engineering, University of Washington, 2025 – present</p><p>B.S. Biomedical Engineering, B.A. Economics, University of Rochester, 2025</p></div>
+  <div><h4>Research interests</h4><p>3D stem cell systems · tissue regeneration · biomechanics · translational R&amp;D</p></div>
+ </div>
+</section>
+
+<style>
+.news{display:grid;gap:14px;font-size:14.5px}
+.news div{display:grid;grid-template-columns:78px minmax(0,1fr);gap:14px}
+.news time{font:700 12px/1.9 "Roboto Mono",monospace;color:var(--link)}
+.news span{color:var(--mute)}
+</style>
+<section id="news">
+ <h2>News</h2>
+ <div class="news" id="news-list"></div>
+</section>
 
 <style>
 .card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-bottom:44px}
@@ -62,60 +120,66 @@ h3::after{content:"";flex:1;border-top:1.5px solid var(--line)}
 .me{background:var(--chip);color:var(--ink);padding:0 4px}
 .ven b{font-weight:700}
 .note{color:var(--mute)}
+.info .press{margin:8px 0 0;font-size:14px;color:var(--mute);border-left:2px solid var(--chip);padding-left:10px}.press b{color:var(--ink);font-weight:700}
 .ph{border-bottom:1px dashed var(--mute)}
-</style>
-  <h3>Research Works</h3>
-  <div id="research"></div>
 
-  <h3>Engineering Projects</h3>
-  <div id="projects"></div>
-</main>
+.info h4{font-family:Poppins,sans-serif;font-weight:600}.thumb .hm{fill:var(--link)}
+.info h4 a{color:var(--ink)}
+.info h4 a:hover{color:var(--link)}
+.me{border-radius:3px}
+.thumb{border-radius:10px;overflow:hidden}
+.ctl button{border-radius:3px}
+</style>
+<section id="research">
+ <h2>Research</h2>
+ <div id="research-list"></div>
+</section>
+
+<section id="projects">
+ <h2>Engineering Projects</h2>
+ <div id="projects-list"></div>
+</section>
 
 <style>
-.side{font-size:15px}
-.photo{width:100%;max-width:300px;aspect-ratio:3/2;overflow:hidden}.photo img{display:block;width:171.4%;max-width:none;margin:-52.4% 0 0 -27%}
-.name{font:700 24px/1.2 Roboto,sans-serif;margin:16px 0 6px}
-.side p{margin:4px 0}
-.links{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 24px}
-.links a{font:500 11px/1 "Roboto Mono",monospace;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:1.5px solid var(--line);padding:6px 9px}
-.links a:hover{background:var(--ink);color:var(--bg)}
-.aff b{display:block;font-weight:700;margin-top:14px}
-.aff b::before{content:"◼ "}
-.aff span{display:block;padding-left:16px}
-.news{display:grid;gap:22px}
-.news div{display:grid;grid-template-columns:64px 1fr;gap:12px}
-.news time{font:700 12px/1.6 "Roboto Mono",monospace}
-.side h3{margin-top:28px}
-.cv{display:inline-block;margin-top:28px;font-weight:500}
+.intro{margin:0 0 22px;font-size:15px}
+.tl{display:grid;gap:22px;margin-bottom:8px}
+.tl>div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:16px}
+@media(max-width:560px){.tl>div{grid-template-columns:minmax(0,1fr);gap:2px}}
+.tl time{font:700 12px/1.75 "Roboto Mono",monospace}
+.tl h5{margin:0;font:700 15px/1.35 Roboto,sans-serif}
+.tl .aud{margin:2px 0 0;font-size:13.5px;font-style:italic;color:var(--mute)}
+.tl p{margin:4px 0 0;font-size:14px;color:var(--mute)}
+.tl figure{margin:10px 0 0;max-width:440px}.tl figure img{display:block;width:100%;height:auto}
+.tl figcaption{margin-top:4px;font-size:12.5px;color:var(--mute)}
+
+.tl time{color:var(--link)}
+.tl figure img{border-radius:10px}
 </style>
-<aside class="side">
-  <div class="photo"><img src="headshot.jpg" alt="Wenqi (Olivia) Di"></div>
-  <p class="name">Wenqi (Olivia) Di</p>
-  <p>wdi2 [at] uw [dot] edu</p>
-  <p>2nd-year PhD Student, Mechanical Engineering</p>
-  <div class="links">
-    <a href="https://linkedin.com/in/wdi2">LinkedIn</a><a href="https://github.com/wenqioliviadi">GitHub</a><a href="Olivia_Di_Resume.pdf">CV</a>
-  </div>
-  <div class="aff">
-    <b>Current Affiliations</b>
-    <span>+ <a href="https://orthop.washington.edu/faculty-profiles/feini-qu-vmd-phd.html">Qu Lab</a>, Orthopaedic Surgery &amp; Sports Medicine and Institute for Stem Cell &amp; Regenerative Medicine, University of Washington</span>
-    <b>Previous Affiliations</b>
-    <span>+ Buckley Lab, Dept. of Biomedical Engineering, University of Rochester</span>
-    <span>+ Lopatkin Lab, Dept. of Chemical Engineering, University of Rochester</span>
-    <span>+ <a href="https://2023.igem.wiki/rochester/">iGEM Team RoSynth</a>, University of Rochester</span>
-    <span>+ Business Analyst Intern, McKinsey &amp; Company</span>
-    <b>Education</b>
-    <span>+ B.S. Biomedical Engineering and B.A. Economics, University of Rochester, 2025</span>
-  </div>
-  <h3>News</h3>
-  <div class="news" id="news"></div>
-  <a class="cv" href="Olivia_Di_Resume.pdf">View full CV</a>
-</aside>
-</div>
+<section id="leadership">
+ <h2>Leadership</h2>
+ <div class="tl" id="lead"></div>
+</section>
+
+<section id="outreach">
+ <h2>Education Outreach</h2>
+ <p class="intro">As part of iGEM Team RoSynth, I helped design and lead synthetic biology education events for 180+ students and community members across Rochester, NY, from elementary schoolers to senior residents. Full documentation is on our <a href="https://2023.igem.wiki/rochester/education">iGEM Education &amp; Outreach page</a>.</p>
+ <div class="tl" id="outreach-list"></div>
+</section>
+
+<style>
+footer{margin-top:48px;padding-top:18px;border-top:2px solid var(--rule);font-size:13px;color:var(--mute)}
+</style>
+<footer>Wenqi (Olivia) Di © 2026 · University of Washington, Seattle, WA</footer>
+</main>
+
+<nav aria-label="Sections">
+ <a href="#about">Welcome!</a><a href="#news">News</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#leadership">Leadership</a><a href="#outreach">Outreach</a><a href="Olivia_Di_Resume.pdf">→ CV</a><a class="mail" href="mailto:wdi2@uw.edu">✉ email</a>
+</nav>
 </div>
 
 <script>
 {
+
 const R=[
  {t:"Transcriptomic Profiling Reveals Regulatory Mechanisms of Hoxa13 During Osteogenic Differentiation",u:null,
   who:"<span class='me'>Wenqi Di</span>, Micaela Glat, Feini Qu",
@@ -141,7 +205,8 @@ const P=[
   who:"iGEM Team RoSynth (10 students incl. <span class='me'>Wenqi Di</span>), advised by Anne S. Meyer",
   ven:"<b>iGEM'23</b> Grand Jamboree, Paris. Gold Medal; nominated for Best Biomanufacturing Project and Best Hardware",
   note:"A dual-channel bioprinter prints engineered E. coli and S. cerevisiae into separate hydrogels so neither outgrows the other, producing rosmarinic acid; the printer cost under $500. I designed extrusion parts in Onshape, ran tensile tests on alginate in MATLAB, and as Entrepreneurship Lead ran customer discovery and wrote the business plan.",
-  tags:[["Wiki","https://2023.igem.wiki/rochester/"],["Outreach","https://2023.igem.wiki/rochester/education"],["News","https://www.rochester.edu/newscenter/3d-bioprinting-plant-based-drugs-pharmaceuticals-591522/"]],art:"igem"}
+  press:"To spread the word, we wrote press releases introducing iGEM, synthetic biology and our project. RoSynth was featured in the <i>Campus Times</i>, the University of Rochester's student newspaper since 1873, in <a href='https://www.campustimes.org/2023/09/01/student-innovators-set-to-showcase-3d-bioprinter-project-at-igem-competition-in-paris/'>Volume 150, Issue 4</a>, and in the <i>Democrat &amp; Chronicle</i>, which serves the greater Rochester area, with the guest column <a href='DC_iGEM_Article.pdf'>&ldquo;UR students seek to make medicines more affordable&rdquo;</a> in print and online.",
+  tags:[["Wiki","https://2023.igem.wiki/rochester/"],["Outreach","https://2023.igem.wiki/rochester/education"],["News","https://www.rochester.edu/newscenter/3d-bioprinting-plant-based-drugs-pharmaceuticals-591522/"],["D&amp;C",'DC_iGEM_Article.pdf'],["Campus Times","https://www.campustimes.org/2023/09/01/student-innovators-set-to-showcase-3d-bioprinter-project-at-igem-competition-in-paris/"]],art:"igem"}
 ];
 const NS='http://www.w3.org/2000/svg',RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const mk=(p,tag,a={},txt)=>{const e=document.createElementNS(NS,tag);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;p.appendChild(e);return e};
@@ -246,14 +311,18 @@ const ANIM={
   draw(0);return draw;
  }
 };
-const card=x=>`<div class="card"><div class="thumb"><svg viewBox="0 0 200 125" id="v-${x.art}" role="img" aria-label="Interactive animation: ${x.t}"></svg><div class="ctl" id="c-${x.art}"></div></div><div class="info"><h4>${x.u?`<a href="${x.u}">${x.t}</a>`:`${x.t}`}</h4><p class="who">${x.who}</p><p class="ven">${x.ven}</p><p class="note">${x.note}</p>${x.tags.length?`<div class="tags">${x.tags.map(([n,h])=>`<a href="${h}">${n}</a>`).join('')}</div>`:''}</div></div>`;
-document.getElementById('research').innerHTML=R.map(card).join('');
-document.getElementById('projects').innerHTML=P.map(card).join('');
+const card=x=>`<div class="card"><div class="thumb"><svg viewBox="0 0 200 125" id="v-${x.art}" role="img" aria-label="Interactive animation: ${x.t}"></svg><div class="ctl" id="c-${x.art}"></div></div><div class="info"><h4>${x.u?`<a href="${x.u}">${x.t}</a>`:`${x.t}`}</h4><p class="who">${x.who}</p><p class="ven">${x.ven}</p><p class="note">${x.note}</p>${x.press?`<p class="press"><b>Press.</b> ${x.press}</p>`:''}${x.tags.length?`<div class="tags">${x.tags.map(([n,h])=>`<a href="${h}">${n}</a>`).join('')}</div>`:''}</div></div>`;
+document.getElementById('research-list').innerHTML=R.map(card).join('');
+document.getElementById('projects-list').innerHTML=P.map(card).join('');
 const run=[];
 for(const k in ANIM){const s=document.getElementById('v-'+k),item={on:true,f:ANIM[k](s,document.getElementById('c-'+k))};run.push(item);
  const io=new IntersectionObserver(es=>{item.on=es[0].isIntersecting});io.observe(s)}
 let prev=0;const loop=t=>{const dt=prev?Math.min(.05,(t-prev)/1000):0;prev=t;run.forEach(r=>r.on&&r.f(dt));requestAnimationFrame(loop)};requestAnimationFrame(loop);
 
+
+const LD=[["2026 – Present", "Founding Member, ComSciCon-PNW", "Co-founded the Pacific Northwest chapter of ComSciCon, a science communication training workshop for graduate students.", ""], ["2026 – Present", "Executive Member, University of Rochester Alumni Network Leadership Council", "Seattle, WA.", ""], ["2024 – 2025", "Senior Design Team Lead, University of Rochester Medical Center", "Led a team of four engineers working with hospital clinicians on the wireless surgical foot controller.", ""], ["2023 – 2025", "Research Ambassador, Office of Undergraduate Research, University of Rochester", "Guest speaker and peer ambassador connecting students with research: led workshops on finding labs, applying for positions and pursuing independent study, and staffed information tables at club fairs.", "IMG"], ["2023 – 2024", "Vice President, Biomedical Engineering Society, University of Rochester", "Coordinated across teams and ran events supporting the chapter's membership and programming.", ""], ["2023", "Teaching Intern, Dept. of Physics and Astronomy, University of Rochester", "", ""], ["2022 – 2023", "Publicity Chair, Biomedical Engineering Society, University of Rochester", "Managed the chapter's website and social media channels.", ""]],OR=[["Jun 2023", "Memorial Art Gallery: Rochester Forum", "Public talk · ~80 University of Rochester alumni", "Presented our iGEM project to alumni from business, law and science, adapting it for a non-specialist audience. The business and patenting side drew the most interest.", [["Slides", "https://static.igem.wiki/teams/4588/wiki/mag-presentation.pdf"]]], ["Jun 2023", "Science communication consultation with Dr. Shane Campbell-Staton", "Expert interview · team development", "Learned from the Princeton evolutionary biologist and host of <i>The Biology of Superheroes</i> how to reach broad audiences: lead with relatable stories, and trust the audience's intellect without assuming prior knowledge.", []], ["Jul 2023", "Upward Bound lab workshop", "Workshop · first-generation and low-income high school students", "Led a hands-on session in a UR teaching lab on plate streaking, yeast colony identification and BioBricks; students built &ldquo;BioBrick bracelets&rdquo; from colored beads.", [["Slides", "https://static.igem.wiki/teams/4588/wiki/designing-biobricks-ub.pdf"]]], ["Jul – Aug 2023", "Rochester Museum &amp; Science Center: Med School 101 Curiosity Camps", "Summer camp · ~40 students aged 9–11 each week, for 2 weeks", "Designed and taught genetic engineering, strawberry DNA extraction and bile-milk digestion activities, and revised the curriculum between weeks based on student feedback.", [["Genetic engineering", "https://static.igem.wiki/teams/4588/wiki/genetic-engineering-medicines.pdf"], ["DNA extraction", "https://static.igem.wiki/teams/4588/wiki/strawberry-dna.pdf"], ["Lesson plan", "https://static.igem.wiki/teams/4588/wiki/strawberry-dna-extraction-lesson-plan.pdf"]]], ["Jul – Aug 2023", "Westside and Brighton farmers markets: &ldquo;Ask a Scientist&rdquo;", "Public engagement · general public", "Talked synthetic biology with visitors at two Rochester-area markets, including a microbiology professor and an American chestnut tree specialist.", []], ["2023", "Highlands at Pittsford senior residence", "Senior outreach · 18–19 residents", "Presented our project with everyday analogies (hydrogels as Jell-O), larger fonts and questions throughout; residents invited us back after the Jamboree.", [["Slides", "https://static.igem.wiki/teams/4588/wiki/highlands-presentation.pdf"]]], ["2023", "Curriculum Design Guide for Synthetic Biology Education", "Resource · educators and future iGEM teams", "Co-authored an inclusive, standards-based guide, donated to Rochester Charter Academy for middle school science classes.", [["Guide", "https://static.igem.wiki/teams/4588/wiki/2023-curriculum-design-final.pdf"], ["iGEM page", "https://2023.igem.wiki/rochester/education"]]]];
+document.getElementById('lead').innerHTML=LD.map(([d,t,p,f])=>`<div><time>${d}</time><div><h5>${t}</h5>${p?`<p>${p}</p>`:''}${f?`<figure><img src="RA.jpeg" alt="Olivia Di speaking on a Research Ambassador panel at the University of Rochester" loading="lazy"><figcaption>Speaking on a research ambassador panel at the University of Rochester.</figcaption></figure>`:''}</div></div>`).join('');
+document.getElementById('outreach-list').innerHTML=OR.map(([d,t,a,p,tg])=>`<div><time>${d}</time><div><h5>${t}</h5><p class="aud">${a}</p><p>${p}</p>${tg.length?`<div class="tags">${tg.map(([n,h])=>`<a href="${h}">${n}</a>`).join('')}</div>`:''}</div></div>`).join('');
 const N=[
  ["2026.12","★ My first PhD abstract on Hoxa13 in osteogenic differentiation was accepted as a late-breaking abstract at ORS 2027!"],
  ["2026","★ Selected presenter at the Association of Science Communicators Annual Meeting / ComSciCon PNW 2026, Portland, OR."],
@@ -263,9 +332,15 @@ const N=[
  ["2024","Selected presenter at the Grand Challenge Scholars Program Annual Meeting, USC Viterbi."],
  ["2024.02","Our iGEM bioprinting project was featured by the <a href='https://www.rochester.edu/newscenter/3d-bioprinting-plant-based-drugs-pharmaceuticals-591522/'>University of Rochester News Center</a>."],
  ["2023.11","★ Team RoSynth won an iGEM Gold Medal at the Grand Jamboree in Paris, among 400+ teams."],
- ["2023.10","Presented my synthetic cartilage poster at the BMES Annual Meeting in Seattle."]
+ ["2023.10","Presented my synthetic cartilage poster at the BMES Annual Meeting in Seattle."],
+ ["2023.09","Team RoSynth was featured in the <a href='https://www.campustimes.org/2023/09/01/student-innovators-set-to-showcase-3d-bioprinter-project-at-igem-competition-in-paris/'>Campus Times</a> and the <a href='DC_iGEM_Article.pdf'>Democrat &amp; Chronicle</a> ahead of the iGEM Grand Jamboree."]
 ];
-document.getElementById('news').innerHTML=N.map(([d,t])=>`<div><time>${d}</time><span>${t}</span></div>`).join('');
+document.getElementById('news-list').innerHTML=N.map(([d,t])=>`<div><time>${d}</time><span>${t}</span></div>`).join('');
+const navs=[...document.querySelectorAll('nav a[href^="#"]')];
+const mark=id=>navs.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id));
+mark('about');
+const so=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)mark(e.target.id)})},{rootMargin:'-30% 0px -60% 0px'});
+document.querySelectorAll('section[id]').forEach(s=>so.observe(s));
 }
 </script>
 </body>
