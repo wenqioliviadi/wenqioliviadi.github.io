@@ -71,7 +71,7 @@ section{padding:36px 0 8px;border-top:2px solid var(--rule)}
   <div class="pf"><img src="headshot.jpg" alt="Wenqi (Olivia) Di" style="width:158.8%;max-width:none;margin:-29.4% 0 0 -19.1%"></div>
   <div>
    <h3>Welcome to my website!</h3>
-   <p>I am Wenqi (Olivia) Di (狄文绮), a second-year PhD student in <a href="https://www.me.washington.edu/">Mechanical Engineering</a> at the <a href="https://www.washington.edu/">University of Washington</a>, advised by <a href="https://orthop.washington.edu/faculty-profiles/feini-qu-vmd-phd.html">Prof. Feini (Sylvia) Qu</a>. I build 3D stem cell systems to study tissue regeneration microenvironments, and I am a College of Engineering Dean's Fellow and Ron and Wanda Crockett Endowed Fellow.</p>
+   <p>I am Wenqi (Olivia) Di (狄文绮), a second-year PhD student in <a href="https://www.me.washington.edu/">Mechanical Engineering</a> at the <a href="https://www.washington.edu/">University of Washington</a>, advised by <a href="https://orthop.washington.edu/faculty-profiles/feini-qu-vmd-phd.html">Prof. Feini (Sylvia) Qu</a>. I build 3D stem cell systems to study tissue regeneration microenvironments. I am a College of Engineering Dean's Fellow, a Ron and Wanda Crockett Endowed Fellow and a recipient of the <a href="https://iscrm.uw.edu/">ISCRM</a> Innovation Pilot Award, co-advised by Dr. Qu and <a href="https://iscrm.uw.edu/faculty/julie-mathieu/">Dr. Julie Mathieu</a>.</p>
    <p>Before UW, I earned a B.S. in Biomedical Engineering and a B.A. in Economics at the <a href="https://www.rochester.edu/">University of Rochester</a>, worked on synthetic cartilage biomechanics, led entrepreneurship for a <a href="https://2023.igem.wiki/rochester/">Gold Medal iGEM team</a>, and interned at McKinsey &amp; Company. I like work that carries rigorous science all the way to something people can use.</p>
    <div class="links">
     <a href="mailto:wdi2@uw.edu">wdi2@uw.edu</a><a href="https://linkedin.com/in/wdi2">LinkedIn</a><a href="https://github.com/wenqioliviadi">GitHub</a><a href="Olivia_Di_Resume.pdf">CV</a>
@@ -83,6 +83,8 @@ section{padding:36px 0 8px;border-top:2px solid var(--rule)}
   <div><h4>Previous affiliations</h4><p>Buckley Lab and Lopatkin Lab, University of Rochester · iGEM Team RoSynth · McKinsey &amp; Company</p></div>
   <div><h4>Education</h4><p>Ph.D. Mechanical Engineering, University of Washington, 2025 – present</p><p>B.S. Biomedical Engineering, B.A. Economics, University of Rochester, 2025</p></div>
   <div><h4>Research interests</h4><p>3D stem cell systems · tissue regeneration · biomechanics · translational R&amp;D</p></div>
+  <div><h4>Awards &amp; fellowships</h4><p>ISCRM Innovation Pilot Award (2026) · College of Engineering Dean's Fellowship (2025) · Ron and Wanda Crockett Endowed Fellowship (2025)</p></div>
+  <div><h4>Earlier honors</h4><p>iGEM Gold Medal (2023) · NAE Grand Challenge Scholar · Alpha Eta Mu Beta, the National Biomedical Engineering Honor Society (2024)</p></div>
  </div>
 </section>
 
@@ -205,7 +207,7 @@ const P=[
   who:"iGEM Team RoSynth (10 students incl. <span class='me'>Wenqi Di</span>), advised by Anne S. Meyer",
   ven:"<b>iGEM'23</b> Grand Jamboree, Paris. Gold Medal; nominated for Best Biomanufacturing Project and Best Hardware",
   note:"A dual-channel bioprinter prints engineered E. coli and S. cerevisiae into separate hydrogels so neither outgrows the other, producing rosmarinic acid; the printer cost under $500. I designed extrusion parts in Onshape, ran tensile tests on alginate in MATLAB, and as Entrepreneurship Lead ran customer discovery and wrote the business plan.",
-  press:"To spread the word, we wrote press releases introducing iGEM, synthetic biology and our project. RoSynth was featured in the <i>Campus Times</i>, the University of Rochester's student newspaper since 1873, in <a href='https://www.campustimes.org/2023/09/01/student-innovators-set-to-showcase-3d-bioprinter-project-at-igem-competition-in-paris/'>Volume 150, Issue 4</a>, and in the <i>Democrat &amp; Chronicle</i>, which serves the greater Rochester area, with the guest column <a href='DC_iGEM_Article.pdf'>&ldquo;UR students seek to make medicines more affordable&rdquo;</a> in print and online.",
+  press:"To spread the word, we wrote press releases introducing iGEM, synthetic biology and our project. RoSynth was featured in the <i>Campus Times</i>, the University of Rochester's student newspaper since 1873, in <a href='https://www.campustimes.org/2023/09/01/student-innovators-set-to-showcase-3d-bioprinter-project-at-igem-competition-in-paris/'>Volume 150, Issue 4</a>, and in the <i>Democrat &amp; Chronicle</i>, Rochester's only daily newspaper, published since 1833 and averaging about 35,000 Sunday print and e-edition copies in fall 2023, with the guest column <a href='DC_iGEM_Article.pdf'>&ldquo;UR students seek to make medicines more affordable&rdquo;</a> in print and online.",
   tags:[["Wiki","https://2023.igem.wiki/rochester/"],["Outreach","https://2023.igem.wiki/rochester/education"],["News","https://www.rochester.edu/newscenter/3d-bioprinting-plant-based-drugs-pharmaceuticals-591522/"],["D&amp;C",'DC_iGEM_Article.pdf'],["Campus Times","https://www.campustimes.org/2023/09/01/student-innovators-set-to-showcase-3d-bioprinter-project-at-igem-competition-in-paris/"]],art:"igem"}
 ];
 const NS='http://www.w3.org/2000/svg',RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -325,6 +327,7 @@ document.getElementById('lead').innerHTML=LD.map(([d,t,p,f])=>`<div><time>${d}</
 document.getElementById('outreach-list').innerHTML=OR.map(([d,t,a,p,tg])=>`<div><time>${d}</time><div><h5>${t}</h5><p class="aud">${a}</p><p>${p}</p>${tg.length?`<div class="tags">${tg.map(([n,h])=>`<a href="${h}">${n}</a>`).join('')}</div>`:''}</div></div>`).join('');
 const N=[
  ["2026.12","★ My first PhD abstract on Hoxa13 in osteogenic differentiation was accepted as a late-breaking abstract at ORS 2027!"],
+ ["2026.06","★ Received an ISCRM Innovation Pilot Award from the UW Institute for Stem Cell and Regenerative Medicine, co-advised by <a href='https://orthop.washington.edu/faculty-profiles/feini-qu-vmd-phd.html'>Dr. Feini (Sylvia) Qu</a> and <a href='https://iscrm.uw.edu/faculty/julie-mathieu/'>Dr. Julie Mathieu</a>."],
  ["2026","★ Selected presenter at the Association of Science Communicators Annual Meeting / ComSciCon PNW 2026, Portland, OR."],
  ["2026","Co-founded ComSciCon-PNW, a science communication workshop for graduate students."],
  ["2025.09","★ Started my PhD in Mechanical Engineering at UW as a College of Engineering Dean's Fellow and Ron and Wanda Crockett Endowed Fellow. Excited to be in Seattle ▲▲▲"],
