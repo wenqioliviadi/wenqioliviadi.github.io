@@ -9,8 +9,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Mono:wght@500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--band:light-dark(#7a62b6,#3b2a63);--bg:light-dark(#fdfcff,#17131f);--ink:light-dark(#2a2238,#ece8f4);--mute:light-dark(#5f5870,#aaa2b9);--line:light-dark(#2a2238,#ece8f4);--link:light-dark(#4b2e83,#c7b8ee);--chip:light-dark(#ebe5f5,#2c2440);--sq:light-dark(#b7a57a,#b7a57a);--card:light-dark(#fff,#1e1929);--rule:light-dark(#d9d1e8,#3a3150)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light dark;--band:#7a62b6;--bg:#fdfcff;--ink:#2a2238;--mute:#5f5870;--line:#2a2238;--link:#4b2e83;--chip:#ebe5f5;--sq:#b7a57a;--card:#fff;--rule:#d9d1e8}
+@media (prefers-color-scheme:dark){:root{--band:#3b2a63;--bg:#17131f;--ink:#ece8f4;--mute:#aaa2b9;--line:#ece8f4;--link:#c7b8ee;--chip:#2c2440;--sq:#b7a57a;--card:#1e1929;--rule:#3a3150}}
+:root[data-theme=light]{color-scheme:light;--band:#7a62b6;--bg:#fdfcff;--ink:#2a2238;--mute:#5f5870;--line:#2a2238;--link:#4b2e83;--chip:#ebe5f5;--sq:#b7a57a;--card:#fff;--rule:#d9d1e8}
+:root[data-theme=dark]{color-scheme:dark;--band:#3b2a63;--bg:#17131f;--ink:#ece8f4;--mute:#aaa2b9;--line:#ece8f4;--link:#c7b8ee;--chip:#2c2440;--sq:#b7a57a;--card:#1e1929;--rule:#3a3150}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:24px;scroll-behavior:smooth}
 body{margin:0;background:var(--band);color:var(--ink);font:300 16px/1.65 Poppins,system-ui,sans-serif;overflow-x:clip}
